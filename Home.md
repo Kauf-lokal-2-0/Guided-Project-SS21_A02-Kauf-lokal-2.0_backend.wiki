@@ -7,5 +7,5 @@ Die Dokumentation des Backends wurde in eine fachliche sowie technische Seite au
 beschreiben zuerst die jeweiligen fachlichen Aspekte des Backends, um daraufhin ein besseres Verständnis für die technische
 Seite zu erhalten.
 
-Zudem werden verschiedene Diagramme bereit gestellt, welche das allgemeine Verständnis des Tools besser verdeutlichen sollen.
+Zudem werden verschiedene Diagramme bereitgestellt, welche das allgemeine Verständnis des Tools besser verdeutlichen sollen.
 
