@@ -9,5 +9,5 @@ Seite zu erhalten.
 
 Zudem werden verschiedene Diagramme bereitgestellt, welche das allgemeine Verständnis des Tools besser verdeutlichen sollen.
 
-Das entsprechende Frontend Wiki kann [hier](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/wiki) eingesehen werden.
+Das entsprechende Frontend-Wiki kann [hier](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/wiki) eingesehen werden.
 
