@@ -1,11 +1,12 @@
 * [Kauflokal Backend](.)
 * Fachlich
-    * [Model](./Model_Fachlich)
-    * [API](./API_Fachlich)
+    * [Model (Fachlich)](./Model_Fachlich)
+    * [API (Fachlich)](./API_Fachlich)
 * Technisch
-* APIs
-    * [APIs](./APIs)
-        * [JSON vs XML](./JsonXml)
-        * [API Style](./ApiStyle)
+    * [Model (Technisch)](./Model_Technisch)
+    * [API (Technisch)](./API_Technisch)
+        * [API Style](./API_Style)
+        * [etc...](./API_etc)
+        
 
 
