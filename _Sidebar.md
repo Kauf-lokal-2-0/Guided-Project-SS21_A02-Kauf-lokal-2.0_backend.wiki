@@ -1,7 +1,7 @@
 * [Kauflokal Backend](.)
 * Fachlich
     * [Model]
-    * [API]
+    * [API](./API (Fachlich))
 * Technisch
 * APIs
     * [APIs](./APIs)
