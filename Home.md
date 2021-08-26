@@ -1,6 +1,6 @@
 Willkommen zum Kauf Lokal 2.0 (Backend) Wiki!
 
-Zum Setup und konfigurieren des Projektes bitte das [README](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_backend) 
+Zum Setup und konfigurieren des Projektes bitte das [README](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend#readme) 
 einsehen.
 
 Die Dokumentation des Backends wurde in eine fachliche sowie technische Seite aufgeteilt. Die folgenden Unterkapitel 
