@@ -17,3 +17,5 @@ ausbauen möchten, empfehlen wir die Implementierung von weiteren Exceptions.
 ## Zusatz: Tests
 Im Laufe des Projektes wurden einige Tests bezüglich bestehender Funktionalitäten implementiert. Zukünftige Teams sollten diese Strategie weiter führen. Neue 
 Funktionalitäten sollten weiterhin getestet werden, um eine optimale Funktionsweise zu garantieren.
+## Zusatz: Überarbeiteter Branch
+Der Branch "Falah_Review" beinhaltet eine verbesserte und "aufgeräumte" Version des backends. Je nach belieben kann der main-branch oder dieser überarbeitete branch verwendet werden.
