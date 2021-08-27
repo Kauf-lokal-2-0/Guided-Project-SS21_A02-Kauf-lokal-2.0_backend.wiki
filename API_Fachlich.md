@@ -18,4 +18,4 @@ ausbauen möchten, empfehlen wir die Implementierung von weiteren Exceptions.
 Im Laufe des Projektes wurden einige Tests bezüglich bestehender Funktionalitäten implementiert. Zukünftige Teams sollten diese Strategie weiter führen. Neue 
 Funktionalitäten sollten weiterhin getestet werden, um eine optimale Funktionsweise zu garantieren.
 ## Zusatz: Überarbeiteter Branch
-Der Branch "Falah_Review" beinhaltet eine verbesserte und "aufgeräumtere" Version des Backends. Je nach belieben kann der main-branch oder dieser überarbeitete branch verwendet werden.
+Der Branch "Falah_Review" beinhaltet eine verbesserte und strukturiertere Version des Backends. Je nach belieben kann der main-branch oder dieser überarbeitete branch verwendet werden.
