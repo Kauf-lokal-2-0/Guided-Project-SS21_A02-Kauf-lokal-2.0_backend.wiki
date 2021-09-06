@@ -9,7 +9,7 @@
         * [etc...](./API_etc)
 * [DevOps](./DevOps)
     * [SonarCloud](./SonarCloud)
-    * [Swagger](./Swagger)
+    * [Swagger API-Dokumentation](./Swagger_API_Dokumentation)
     * [Jira](./Jira)
         
 
