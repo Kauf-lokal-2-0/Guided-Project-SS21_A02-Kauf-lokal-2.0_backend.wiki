@@ -7,6 +7,10 @@
     * [API (Technisch)](./API_Technisch)
         * [API Style](./API_Style)
         * [etc...](./API_etc)
+* [DevOps](./DevOps)
+    * [SonarCloud](./SonarCloud)
+    * [Swagger](./Swagger)
+    * [Jira](./Jira)
         
 
 
