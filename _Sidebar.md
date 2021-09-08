@@ -2,7 +2,7 @@
 * [Fachlich](./Fachlich)
     * [Model (Fachlich)](./Model_Fachlich)
     * [API (Fachlich)](./API_Fachlich)
-* [Technisch]
+* [Technisch](./Technisch)
     * [Model (Technisch)](./Model_Technisch)
     * [API (Technisch)](./API_Technisch)
         * [API Style](./API_Style)
