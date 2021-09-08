@@ -1,1 +1,64 @@
-...
+# Coupon API Spezifikation
+
+### Anmerkung
+* Wie bereits im fachlichen Teil erläutert, wurde in diesem Projekt eine entsprechende Swagger-Dokumentation gepflegt, diese kann
+  [hier](http://79.171.179.211:443/swagger-ui.html#!) eingesehen werden.
+
+## REST API
+
+## GET
+
+### Einen speziellen Coupon erhalten
+```  
+GET:[Server URL]:[Server PORT]/coupon/{id}
+```
+* Request: *String id*
+* Response: *Coupon-DTO*
+
+### Alle Coupons erhalten
+```  
+GET:[Server URL]:[Server PORT]/coupon
+```
+* Request: *empty*
+* Response: *Liste von Coupon-DTOs*
+
+## POST
+
+### Einen neuen Coupon erstellen
+```  
+POST:[Server URL]:[Server PORT]/coupon
+```
+* Request: *Coupon-DTO*
+* Response: *Coupon-DTO*
+
+## PUT
+
+### Einen Coupon aktualisieren
+```  
+PUT:[Server URL]:[Server PORT]/coupon
+```
+* Request: *Coupon-DTO*
+* Response: *Coupon-DTO*
+
+## DELETE
+
+### Einen Coupon über eine ID löschen
+```  
+DELETE:[Server URL]:[Server PORT]/coupon/{id}
+```
+* Request: *String id*
+* Response: *empty*
+
+---
+
+## DTO
+
+### Coupon-DTO
+- UUID id
+- String name
+- String description
+- Integer couponCode
+- Date expiryDate
+- Float value
+- Date created
+- UUID vendorID
