@@ -1,1 +1,19 @@
-...
+# User Model
+
+## Anmerkung
+* Wie bereits im fachlichen Teil erläutert, wurde in diesem Projekt eine entsprechende Swagger-Dokumentation gepflegt, diese kann
+  [hier](http://79.171.179.211:443/swagger-ui.html#!) eingesehen werden.
+
+## Attribute
+|      Datentyp      |   Attributname  |                          Anmerkungen                         |
+|:------------------:|:---------------:|:------------------------------------------------------------:|
+|        UUID        |        id       |                              -                                |
+|       String       |    firstName    |                              -                                |
+|       String       |     lastName    |                              -                                |
+|       String       |      email      |                              -                                |
+|       Address      |     address     |                              -                                |
+|       Integer      |      level      |                      Das Level des Users                     |
+|   Set < Vendor >   | favoriteVendors |                              -                                |
+|   Set < Coupon >   | favoriteCoupons |                              -                                |
+| Set < Experience > |   experiences   |   Die eraltenen Erfahrungen, welche der User gesammelt hat   |
+|   Set < Rating >   |     ratings     | Die verschiedenen Bewertungen, welche der User abgegeben hat |
