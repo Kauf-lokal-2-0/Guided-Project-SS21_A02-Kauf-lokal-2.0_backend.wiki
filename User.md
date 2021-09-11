@@ -82,7 +82,7 @@ DELETE:[Server URL]:[Server PORT]/user/{id}
 - String lastName
 - String email
 - Address address
-- Set<Rating> ratings
-- Set<UUID> favoriteVendorsIDs
-- Set<UUID> favoriteCouponIDs
-- Set<Experience> experiences
+- Set < Rating > ratings
+- Set < UUID > favoriteVendorsIDs
+- Set < UUID > favoriteCouponIDs
+- Set < Experience > experiences
