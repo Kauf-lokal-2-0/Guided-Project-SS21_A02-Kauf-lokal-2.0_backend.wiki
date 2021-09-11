@@ -10,6 +10,6 @@
 |:----------:|:------------:|:-----------:|
 |    UUID    |      id      |      -      |
 | EventTypes |  eventTypes  |      -      |
-|    UUID    |     refId    |     ???     |
+|    UUID    |     refId    |     Verweist auf Message-Objekt     |
 |    UUID    |   vendorId   |      -      |
 |    Date    |    created   |      -      |
