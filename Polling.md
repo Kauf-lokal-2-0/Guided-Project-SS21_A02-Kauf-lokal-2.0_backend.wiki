@@ -48,10 +48,10 @@ POST:[Server URL]:[Server PORT]/poll/{voteId}/vote/{voteOptionId}
 - int totalAmountVoters
 - String imageURL
 - UUID vendorId
-- Set<PollOptionDTO> votingOptions
+- Set < PollOptionDTO > votingOptions
 
 ### PollOption-DTO
 - UUID id
 - String title
 - int totalAmountVoters
-- Set<UUID> users
+- Set < UUID > users
