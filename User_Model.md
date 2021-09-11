@@ -16,5 +16,5 @@
 |       Integer      |      level      |                      Das Level des Users                     |
 |   Set < Vendor >   | favoriteVendors |                              -                                |
 |   Set < Coupon >   | favoriteCoupons |                              -                                |
-| Set < Experience > |   experiences   |   Die eraltenen Erfahrungen, welche der User gesammelt hat   |
+| Set < Experience > |   experiences   |   Die erhaltenen Erfahrungen, welche der User gesammelt hat   |
 |   Set < Rating >   |     ratings     | Die verschiedenen Bewertungen, welche der User abgegeben hat |
