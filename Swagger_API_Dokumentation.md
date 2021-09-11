@@ -39,7 +39,7 @@ public class SwaggerConfig {
 }
 ```
 ## Rest-Controller-Dokumentation
-Die folgenden Abschnitte verdeutlichen die Funktionsweise der Swagger-Dokumentation
+Die folgenden Abschnitte verdeutlichen die Funktionsweise der Swagger-Dokumentation.
 ### @API:
 ```
 @Api(description = "API-endpoint ExampleRestController!")
