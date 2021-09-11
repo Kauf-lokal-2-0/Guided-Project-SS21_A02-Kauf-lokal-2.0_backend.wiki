@@ -6,7 +6,7 @@ verwendet wurde als vom Frontend-Team.
 Während das Frontend-Team mehr Fokus auf zusätzliche Treffen gelegt hatte, an denen die einzelnen zu bearbeitenden Aufgaben 
 vergeben wurden, hat sich das Backend-Team mit Jira auf einem Theoretischen Weg organisiert.
 
-Das Backend-Team hat sich ein mal Wöchentlich getroffen, um die verschiedenen Aufgaben, welche in diesem Sprint erledigt werden 
+Das Backend-Team hat sich ein mal pro Sprint getroffen, um die verschiedenen Aufgaben, welche in diesem Sprint erledigt werden 
 sollten, in das Backlog einzutragen. Häufig wurden hier schon einige Aufgaben den verschiedenen Mitgliedern aus dem Backend-Team 
 zugeordnet.
 
