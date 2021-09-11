@@ -81,7 +81,7 @@ um die vorhandenen Statistiken anzuzeigen (zum Beispiel kann man sehen, wer welc
 
 ![Code-tab](images/sonarcloud_code.PNG "Projektcode in Sonarcloud")
 
-Sonarcloud kann jederzeit über [sonarcloud.io](https://sonarcloud.io) aufgerufen und eingesehen werden. Wann genau eine Analyse
+Sonarcloud kann jederzeit über [sonarcloud.io](https://sonarcloud.io) aufgerufen und eingesehen werden (nur, wenn man Mitglied im richtigen Repository bzw. der richtigen Organisation ist und wenn diese Sonarcloud verwendet). Wann genau eine Analyse
 gestartet wird, ist in der jeweiligen branch-.yml-Datei unter .github/workflows definiert.
 
 ## Cleaned code
