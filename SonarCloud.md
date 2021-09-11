@@ -99,3 +99,8 @@ als auch zu einer besseren Lesbarkeit des Quellcodes.
 - **SonarCloud**: Die automatische Analyse auf Sonarcloud startet jedes mal, sobald Änderungen auf dem **main-branch** vorgenommen wurden. 
   Das Repository wird jederzeit durch Sonarcloud überwacht, sobald eine Änderung an diesem **main-branch** vorgenommen wurde, 
   wird eine entsprechende Analyse ausgelöst.
+
+## Literatur
+- [SonarQube Dokumentation + SonarLint](https://docs.sonarqube.org/latest/)
+- [SonarQube](https://www.sonarqube.org/)
+- [SonarCloud](https://sonarcloud.io/projects)
