@@ -6,7 +6,7 @@ Diese Tools werden im folgenden näher erläutert und durch verschiedene Beispie
 **Hinweis:** Auf der unteren Ebene dieser Wiki-Seite kann eine Anleitung gefunden werden, wie man SonarLint installiert und wie man sich bezüglich Sonarcloud verhalten muss.
 
 ## Anmerkung
-In diesem Projekt wurde lediglich eine Sonarcloud-Instanz für das Frontend angelegt, da hier die meiste commit-Aktivität herrschte.
+In diesem Projekt wurde lediglich eine Sonarcloud-Instanz für das Frontend angelegt, da hier die meiste Repository-Aktivität herrschte.
 Innerhalb des Gesamtteams wurde geregelt, dass sich das Backend um die Initialisierung von Sonarcloud kümmert und diese 
 nschließend pflegt.
 
