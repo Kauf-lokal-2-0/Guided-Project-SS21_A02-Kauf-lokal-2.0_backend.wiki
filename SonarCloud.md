@@ -7,8 +7,7 @@ Diese Tools werden im folgenden näher erläutert und durch verschiedene Beispie
 
 ## Anmerkung
 In diesem Projekt wurde lediglich eine Sonarcloud-Instanz für das Frontend angelegt, da hier die meiste Repository-Aktivität herrschte.
-Innerhalb des Gesamtteams wurde geregelt, dass sich das Backend um die Initialisierung von Sonarcloud kümmert und diese 
-nschließend pflegt.
+Innerhalb des Gesamtteams wurde geregelt, dass sich das Backend um die Initialisierung von Sonarcloud kümmert und das Tool anschließend pflegt.
 
 ## Einleitung
 Für die kommenden Erklärungen wurde ein Beispielhafter Code entwickelt. Dieser kann im folgenden eingesehen werden.
