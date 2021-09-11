@@ -99,11 +99,11 @@ DELETE:[Server URL]:[Server PORT]/vendor/{id}
 - Address address
 - String emailAddress 
 - OpeningTime openingTime
-- Set<String> detailImages
-- Set<Coupon> coupons
-- Set<Rating> ratings
-- Set<Message> messages
-- Set<Event> events
+- Set < String > detailImages
+- Set < Coupon > coupons
+- Set < Rating > ratings
+- Set < Message > messages
+- Set < Event > events
 
 ### VendorCategory-DTO
 - VendorCategory vendorCategory
