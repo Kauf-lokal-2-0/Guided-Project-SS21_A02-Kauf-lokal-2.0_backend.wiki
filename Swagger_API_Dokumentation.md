@@ -120,21 +120,21 @@ Die folgenden Kapitel beschreiben exemplarisch den Aufbau der Swagger-UI und der
 In dieser Abbildung erkennt man die Auflistung der verschiedenen Controller. Zudem werden hier auch die verschiedenen Informationen 
 der Initial-Datei aufgelistet (Created by.., See more at... usw.).
 
-![Swagger-Übersicht](images/Swagger_uebersicht.png "Swagger-Übersicht")
+![Swagger-Übersicht](images/swagger_uebersicht.png "Swagger-Übersicht")
 ### Swagger-Detail-Übersicht
 Mit einem Klick auf die einzelnen Controller öffnet sich eine entsprechende Detail-Ansicht. Hier werden die verschiedenen 
 API-Mapping-Operationen aufgelistet, welche ebenfalls mit einem Klick eingesehen werden können (nächstes Bild).
 
-![Swagger-Übersicht-Details](images/Swagger_uebersicht_details.png "Swagger-Übersicht-Details")
+![Swagger-Übersicht-Details](images/swagger_uebersicht_details.png "Swagger-Übersicht-Details")
 ### Swagger-Beispiel < Get >
 Über einen Klick auf eine entsprechende Operation, werden hier die zugehörigen Details zu dieser Operation angezeigt. Zudem 
 befindet sich hier ein zusätzlicher Knopf "Try it out!", wodurch die entsprechenden Ergebnisse eingesehen werden können (nächstes Bild).
 
-![Swagger-Übersicht-Details-Get](images/Swagger_uebersicht_details_get.png "Swagger-Übersicht-Details-Get")
+![Swagger-Übersicht-Details-Get](images/swagger_uebersicht_details_get.png "Swagger-Übersicht-Details-Get")
 ### Beispiel-Ausführung < Get >
 Über den Knopf "Try it out!" können die entsprechenden Ergebnisse dieser API-Mapping-Operation eingesehen werden. In diesem Beispiel 
 wurde die GET Operation ausgeführt, alle Vendors werden ausgegeben.
 
-![Swagger-Übersicht-Details-Get-Executed](images/Swagger_uebersicht_details_get_executed.png "Swagger-Übersicht-Details-Get-Executed")
+![Swagger-Übersicht-Details-Get-Executed](images/swagger_uebersicht_details_get_executed.png "Swagger-Übersicht-Details-Get-Executed")
 
 
