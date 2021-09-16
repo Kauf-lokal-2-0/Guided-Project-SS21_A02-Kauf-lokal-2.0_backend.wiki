@@ -16,7 +16,7 @@ eingesehen werden.
 Bilder zur Swagger-UI können im Wiki-Kapitel [Swagger API-Dokumentation](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_backend/wiki/Swagger_API_Dokumentation) 
 eingesehen werden, hierdurch erspart man sich die lokale Ausführung des Backends.
 ## Zusatz: Exceptions
-In diesem Projekt wurde nur eine Exception umgesetzt (EntityNotFoundException). Für zukünftige Teams, welche das Prjekt weiter
+In diesem Projekt wurde nur eine Exception umgesetzt (EntityNotFoundException). Für zukünftige Teams, welche das Projekt weiter
 ausbauen möchten, empfehlen wir die Implementierung von weiteren Exceptions.
 ## Zusatz: Tests
 Im Laufe des Projektes wurden einige Tests bezüglich bestehender Funktionalitäten implementiert. Zukünftige Teams sollten diese Strategie weiter führen. Neue 
