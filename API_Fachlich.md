@@ -11,6 +11,10 @@ für eine Swagger-Dokumentation. Die Swagger-Dokumentation wurde im laufe des Pr
 kann durch **http://localhost:8080/swagger-ui.html** jederzeit aufgerufen und über ein erstelltes UI eingesehen und bedient werden.
 Zukünftige Teams sollten diese Dokumentation weiterhin pflegen, eine entsprechende Dokumentation zu Swagger kann [hier](https://swagger.io/docs/) 
 eingesehen werden.
+
+**Hinweis:** Der oben aufgeführte Swagger-UI-Link kann nur eingesehen werden, wenn das Backend ausgeführt wird. Entsprechende 
+Bilder zur Swagger-UI können im Wiki-Kapitel [Swagger API-Dokumentation](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_backend/wiki/Swagger_API_Dokumentation) 
+eingesehen werden, hierdurch erspart man sich die lokale Ausführung des Backends.
 ## Zusatz: Exceptions
 In diesem Projekt wurde nur eine Exception umgesetzt (EntityNotFoundException). Für zukünftige Teams, welche das Prjekt weiter
 ausbauen möchten, empfehlen wir die Implementierung von weiteren Exceptions.
